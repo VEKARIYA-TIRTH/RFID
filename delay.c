@@ -9,7 +9,7 @@
  T0PC=0;
  T0PR=PCLK-1;
  T0TC=0;
-
+///for timer 0 to 1 for start the timer or stop the timer
  T0TCR=1;
  while(T0TC<ms);
  T0TCR=0;
